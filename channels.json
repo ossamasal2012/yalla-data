@@ -1,28 +1,4 @@
 [
-    {
-    "n": "ليل البنفسج 2 الحلقة 9",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXpA2waHBobL_VlG1MmROIGE9eRn4OBigDxgJb5wNlZw&s",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1",
-        "u": "https://github.com/ossamasal2012/yalla-data/releases/download/1.0/09.mp4",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "بث مباريات (تعليق اجنبي)",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPg8YbtJt5avN243IwCmOp2EwjRLaBZESKl3NueM-QNA&s=10",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1",
-        "u": "https://live2.jorvakstreamcache.com/live/channel1.m3u8",
-        "t": "v"
-      }
-    ]
-  },
   {
     "n": " الوان الرياضية لبث جميع المباريات",
     "logo": "https://www.newsroom.info/Upload/libfiles/55/4/385.jpeg",
@@ -58,7 +34,7 @@
         "t": "v"
       },
       {
-        "n": "سيرفر 3",
+        "n": "سيرفر 2",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee1",
         "t": "v"
       }
@@ -70,7 +46,7 @@
     "c": "كرة قدم",
     "s": [
       {
-        "n": "سيرفر 3",
+        "n": "سيرفر 1",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee2",
         "t": "v"
       }
@@ -82,7 +58,7 @@
     "c": "كرة قدم",
     "s": [
       {
-        "n": "سيرفر 3",
+        "n": "سيرفر 1",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee3",
         "t": "v"
       }
@@ -94,7 +70,7 @@
     "c": "كرة قدم",
     "s": [
       {
-        "n": "سيرفر 3",
+        "n": "سيرفر 1",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee4",
         "t": "v"
       }
@@ -106,8 +82,7 @@
     "c": "كرة قدم",
     "s": [
       {
-
-        "n": "سيرفر 3",
+        "n": "سيرفر 1",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee5",
         "t": "v"
       }
@@ -120,16 +95,6 @@
     "s": [
       {
         "n": "سيرفر 1",
-        "u": "https://vg162.adcdsd123321.shop/6.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 2",
-        "u": "https://liveyalh.blogspot.com/p/bein6.html",
-        "t": "i"
-      },
-      {
-        "n": "سيرفر 3",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee6",
         "t": "v"
       }
@@ -142,16 +107,6 @@
     "s": [
       {
         "n": "سيرفر 1",
-        "u": "https://vg162.adcdsd123321.shop/14.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 2",
-        "u": "https://liveyalh.blogspot.com/p/bein7.html",
-        "t": "i"
-      },
-      {
-        "n": "سيرفر 3",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee7",
         "t": "v"
       }
@@ -163,17 +118,8 @@
     "c": "كرة قدم",
     "s": [
       {
+
         "n": "سيرفر 1",
-        "u": "https://vg162.adcdsd123321.shop/16.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 2",
-        "u": "https://liveyalh.blogspot.com/p/bein8.html",
-        "t": "i"
-      },
-      {
-        "n": "سيرفر 3",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee8",
         "t": "v"
       }
@@ -185,348 +131,9 @@
     "c": "كرة قدم",
     "s": [
       {
-        "n": "سيرفر 1",
-        "u": "https://vg162.adcdsd123321.shop/17.m3u8",
-        "t": "v"
-      },
-      {
-  "n": "سيرفر 3",
+  "n": "سيرفر 1",
   "u": "https://adam-bein.vercel.app/api/channel?ch=beee9",
   "t": "v"
-}
-    ]
-  },
-  {
-  "n": "bein sport 1-5",
-  "logo": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBw0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ8NDQ4OFREXFhgRFRUYHTQsGCYxJxYWLTEhKCkuLi46Fx86ODMsQygwLisBCgoKDg0OGhAQFSslICYvLy0rLy81LS8rMisrKystLTItLystLS0tLS01KysvKystLS0rLSsrLS0tLS0tLSsuLf/AABEIAOEA4QMBIgACEQEDEQH/xAAcAAEBAAMBAQEBAAAAAAAAAAAAAQUGBwMECAL/xABPEAABAwMABAcHEAcHBQAAAAABAAIDBAURBhIhMQcTF0FRYdIUIjI1UnGUFkJTVFVzdIGRk5WxsrPB0zRihKGktOMIFTNygqLxIyU2wvD/xAAaAQEBAQEBAQEAAAAAAAAAAAAAAQIDBAUG/8QALREBAAEDAgMHBAIDAAAAAAAAAAECAxESMSFRYQQTFEFSgfAiMnGRM7GhwfH/2gAMAwEAAhEDEQA/ANMREX6F7RERAREQEREBERAREQEREBERAREQEREBERAREQERFAREQEREBERUEREBERAREQEREBERAREQEREBERQEREBEREEURBUUyplBUURRFyiiIP6REWmhERAREQEREBERQEREQRREFRRMoKoplEFRRFEXKmUUQVFEQVFERBFEQXKKIoPRERabEREQRREFTKimUH9KKZREVMqIoGURRBUURBVEURFRTKZUFUURBUyoiIIiZQEURBUURQeqKItNLldQ4OdD7dX2/j6qB0kvHys1hNKzvRjAw12Fy5dv4HvFP7TP+C83aqppt5ifNi5OIfVyb2X2q70mo7Scm9l9qu9JqO0vbT6+1FvhopKfU1p7nSUsmu3WHFPLtbG3Ye93rZ18+blyIzqn9uOqrm1Lk3svtV3pNR2k5NrL7Vd6TUdpbaiz31z1T+zVPNqXJtZfarvSajtJybWX2q70mo7S21E7656p/Zqnm1Lk2svtV3pNR2k5NrL7Vd6TUdpbaid9c9U/s1TzajybWX2q70mo7Scm1l9qu9JqO0tuRO+ueqU1TzajybWX2q70mo7Scm1l9qu9JqO0tuRO+ueqTVPNqPJtZfarvSajtL5rnwd2eOnnkZSuDmQyvae6Kg4cGEg41lu6+K9folV8Gn+7KsXrmfuldU835stVunrJWU9NE6WZ+0NbjYOdxJ2NHWV0Ki4IKhzQaiuhifzsigdOB/qLm/Utj4H7NHBbWVeqOOrC57nY2iJri1jAejYT/qW9r03u1VRVMUtVVzng5TyOn3T/AIP+qnI6fdP+D/qrpFDeKWolngimY6ameWTRZxIwg79U83XuX3LjPabsbz/TOupynkcPun/B/wBVORw+6f8AB/1V1ZE8Vd9X9GuXF9I+DE0FFUVnd/G8QwO4vuXU1u+AxrcYcb+hc8X6G4SPEtf7037xq/PC9nZrlVdMzVLpTOY4rlFEXpaVRERHqiiZVbVdv4HvFP7VP+C4dldx4HfFP7VP+C8vbP4/di5s/jhdIFLbCSABe7eSTsAHfqT6b1tfNJBo/RMq2QuLJbjVPMdC145mY2yecHo2EEFfPw4wOltlLE3GtLc6aJud2s6OVoz8q3ey2uGhpoaSnaGxQMDGjnPS49JJySeteLNMW4mYzPFy8mnSXbSmiBmqrfb6+Bu17LbJMypa3nIa/wAPzAZK2jRnSKlulOKmleS3JZJG8assMg3se3mP/wAFllzqpa21aUxOhGrBeqOodUxjY3uiBrpONx04HyvcedZjFcTwxKbs3pZppHQSx0dNTyXC5TDMdHBva3y5HY7wf87BtWKFZpiRxvcdma3f3MZZjNjydcO1c9ecKcENKJqWovMvf1l0qZ5HyHaWQtkLWxN6ANU7P8vQFmLjwhWWlmlp569jJoXFkjOKndquG8Za3C1jTOmmnON1eei2mjayd9BW00luucYLjSTODmys8uJ/rxs+vGcErC6f8IVTarnR0UMEMkUkcM07pNfjHNkmfHqswcNxqE5IO8bNm3C8JOl9mrKaKqoa5hudBNFPRuEU7HOGuNaMkt3Y24J9b1rA8LtQJrxbZgMCW3W6UDoDqiU/iutu1E1RM08+CxHF0PhG4RGWYsp4Ym1FZIzjNV7i2KGPJAc/G0k4OGjG47Rszp9l4Zqtk7W3Okh4h+qS+njliljYfXhr3HXHmxz79y+HSNjZNN2skAezu63DVd3zcCmidjB6+ZdI4T9EhdqE8U0d20utLTHZl+zvoSeg/WGpEW6YpiqN43ODbYJmSMZJG5r45Gtex7TlrmOGQ4HnClVNxcckmM8Wx78ZxnAzhco4EdLC5rrPUuIfEHPoy/IcWAkvgOedu8Doz5K6ldf0ao94l+wV57lE0VaZZmMS0rgs05qb06tbUwwRmDiXxmHXHeSF/eu1ickam/ZnO5blev0Sq+DT/dlci/s8f4lz95ofrmXXb1+iVXwaf7srd6mKbuIJ3Yfg38S274OPtFbKta4N/Etu+Dj7RWyrnc++fyTu/OmmNRJDeq6WKR8UrKt5ZJG4se07NxC3TRLhV8GC6t6AKyJv3rB9bfk51o2nXje4/CpPwWCX0+7proiJjydcRMP1PSVMU8bJYZGSxPGsySNwexw6QRvXsvzbotpDcKCZooXPeZHDNLquljnPRxY256xgr9CWWqnnpopammNJM5uXwGRsmofOP+V4L1mbfm5zThiOEjxLX+9N+8avzuv0Rwk+Jbh7037xq/Oy9XY/sn8tUbKiiL1tLlFEQeqKIq2q7jwOeKP2qf8ABcNXceBzxR+1T/gvL2v+P3Yr2fbwn2aautUraYE1NNJHWU4aMuMkRzho6cF2OvCyOh+ktPdqOOqgc3W1WieLPfwy42sI+o84WbWmXrg7ppqh1bRVFTaqx5Jklon6jJSTkl7OfrwRnnyvBTNM06anJuT3BoJJAABJJOAAOclc5tMzb5pC6vi7+3WmnlpIZh4M9VKCHlvSNVx+Rp517v4Oamqw26X2vrYOenjApYnjoeA4631rdbXbaejgZTUsTIYIxhkbBgDnJPSeknaVc00ROJzJs0bgzrRb5KnR2qPF1FJPLJRF+wVVI9xeHMPOdpJHX+qcbzLbKV7i99NA97vCc6FjnHzkhY3SnRKhuzGCqY4SxbYKmF3F1EJ6Wu/A5C14aCXQDihpNcBT4xqmMGox79rZVmaap1ZxPmbvvvF0ttPX0dtjoIKqrqpAJI4ooc00HPNJs2DnxvIB6s824axi/UYGwCjov5qZdY0W0QorUHmna+SeX/Gq6h3G1Mp63cw6hhYrTDg8hu1fS1z6mSIwMjjkiaxrhLGyRzwA7PeHLjk7fMt266Ka8rExEue3z/zlvw+3/wApCu7rSqzg9hlvjb0amQEPildTajcGWONsbSH52DDRkYPnW6rF2uKopx5Qky4bwt6Oy2yvivNDmJk0we9zBsgrAc62Oh23qyHZ8Jb1BwhW2ptElVLUwwzGmkbLSmRvHNn1COLaw7XZO48622622Ctp5aWpjEsEzdV7DkZG8EEbiNhBG7C5jLwIU5m1mXGdsGf8N0DHzAdAkzj/AGrcV0V0xFc8YXMTu+L+zzE4Oub8HV1KJmtzaw40kfvHyrrN6/Q6r4NP92V4aN6P0trpm0tIzUjBL3OcdaSWQ73vdznYPkAGML3vf6HVfBp/uyudyvXc1QkzmWH4NvElu+Dj7RWyrWuDbxJbvg4+0Vsqzc++fyTu/N2nZxd7j8Kk/BZbRXg5r6/VkmBoqU4PGStPHPH6kf4ux1ZXWqLQ2girJ690XH1U0zpg+bDxCTzRt3Dz7+tbCvTV2rFMRS1qYTRvRWhtjMUsI4wjD55O/nk87uYdQwOpZtEXkmZmcyw1nhJ8S3D3lv3jV+dl3ThgvMdPbXUusOOrXNYxnOImuDnvx0bAP9QXCl9DskYobp2VFMovU0Kr+VUHrlFEWmhdT0E0uo7VaoG1QmJnqKtzOKjD9jCwHO0Y8ILlmVl7j4ttnv1z+1AuV2iK4imfnCUni6zysWnyav5hvaTlYtPk1fzDe0uHIuXhLfVnTDuPKxafJq/mG9pOVi0+TV/MN7S4amU8Jb6mmHcuVi0+TV/MN7ScrFp8mr+Yb2lw1FPC2+pph3LlZtPk1fzDe0nKzafJq/mG9pcNUTwtvqaYdz5WbT5NX8w3tJys2nyaz5hvaXDMonhbfU0w7nys2nyav5hvaTlZtPk1fzDe0uGInhbfVNMO5crNp8mr+Yb2kPCNba5stJCKkSzwVLWa8QazIhe7adbZsaVwxZnQ/wAYQe91n8pKpPZqIiZNMNu0Y4UW0FDTUZoXS8REGcYKgM1tpOcamzespyzM9zXelDsLkTTsHmCq6T2e3M5wuIdb5Zme5rvSx2E5Zme5rvSx2FyRFPD2+SYh1vlmZ7mu9LHYXz1vDLKWkU9vYx5Gx81QZGg/5GtGflC5Yonh7fIxD7btdKitnfUVUrpZX7C44Aa0bmtA8EDoH4r41EXbZVUREDKKIiPZFEWmzKzFx8W2z365/agWGWYuPi21+/XP7UCzO8fPKRdE7E651jKUPETNV8s0p28XC3GXfvA+NbBFT6LTyNpY5LnG572xx1ztQxOeThpc07gTj1o+LesNoNc56OtM0NM+rb3PM2pgY0lzqU41z1Yw36udZeOm0VqHNEdTcqB73AR8a1skUTidmTg7Osu85C5VzOrz9v8AbMsfRaGVEl3faXvax0Jc+acDvW04aHcaAekObs6XLKQUOi9RKKKKe4RyPcIoq95Y6CSQnDct6CcetHnG9Z3RqirW6QXSGumbPVOtkrRUarYmSMJiDHarRhuzGfMd+9YK3cHktNJFPca63wUkLmSSujqXPkcGkHUaC0b8dPxFYmvO9XlGxlgYtFKx90faWhpqI3kPftEbYgA7jj0DDmnp74Des1NS6MUbjBNLcLjK06ss9NqRwNeN+ptGflcOtZahvXd79K66mDmyOoYW0uzEop2sexzh0EhjT1bFzALcaqt5xjH7wNtvmjFP3Iblaal9XRMcGVEcrQ2qpXHywAMjaNuOcHaNo9bPo/b4KCO53eSo4uoe9lJSU2BLMG5Be4ncNh5xzbTkBenBdtkujJP0R9qqO6s+BgY1SfiMn71ma7Rarulm0f7mdTt4mkk4zj5TFkv4vGO9OfBKxVXMTpmff2TLA3fR+gqKCa5WaSfVpXNFXR1WDLE1257SN4+M8+3ZhZXRqwaN3KdlLBLdeOMbpDxnEsb3oGdob1rzq6Bmj1sr6aonhlud1ijh7nhc5zIaYFw4xxIHlP5htwBnBK+Pgd8cs+DVH/qkzOiZiZ4bD4bnSWWZsMNpdcZKyaohhjbVCMQnXdq7SBkbSFla+26OW6R1FVvuNXVR4bUTU+oyKKQgEhoJGcZ/W/BaXaJpo6mmkp2l9RHPC+FgaXF8oeC1uBvycDHWt3utXo7WVE0tdFdLdWucRVRxhr4xMNjjggnm6B5lqqJicZnH+Rr2l+j7KCSnfBP3TRVsPdFJORh7mbMtcOkazeYeFuC8dD/GEHvdZ/KSrJ6c2+aCG26lb3da3Qy/3bIY2xujBLS+N+ACT4O09BGBhYzQ0f8AcIeqKtceoCjmJKsTm3PHmMI07B5gqo3cPMEXVVRTKKIqKKIKiiIKoiiIqKIg9kUyotNqszcfFlr9+uf2oFhVmLl4stfv10+1AszvHzylHpodf/7srW1DozLE6N8FREMaz4X4zq52Z2A7d+MbM5Wdjt2irHCf+8qx8IdrCiNO/jCBt4ov1N3NnPx860ZTKzVRmc5wN/oNOIJLrcK+pa+GOot8tLTxtbxjm+BqMdjnOCSdwJ3rnzGAAbACANwX9IrTTFOwy2jN+mtlUyqhAfhro5YneBNC7GtGejcNvMQN+5bFJR6MVZMzK2qtmt3z6R9O6VrDziMtBGOgZPmG5aOik0ZnOcI3C8aRUNPRSWyzRyiGcjuytqBqz1QHrAOZvxDeRjaSfi0mu9NVW6y00es6WigqI6gOYQ1rnFmACd/gnctbTKRREDa77pDT3C10jajXN1o38Q2TVJbPSY3vd0jvevIJ9cceXB5e6e3XJlTUlwiEMzCWMLyHOAxsHm/etZyiaI0zT5D3t9W+nmgqI8CSCWOZmd2sxwcAerYt5uTtHLpM+ulrqq3TTYfU0xgdMOMxguY4NI24/HA3LnyJVTmc5wNo0zv1NUso6KgZIygt8b2xOl2SzSOI1pHDm3f7jsG5fLYBxFJca52wCnNup+YuqKnY4tP6sYkJ/wAwWOs9rmrZmwQNBcQXve46sUMQ8KWR3rWjnK+3SO4Qu4mioyXUVFriOQjDqqd2OMqXDmyRho5mgdOBnER9MfP+owqKIugqKIoKoiiCooiIqmUUQVVfyqg9VERabFsf93TVdtt4p+Je6Ga4ca19VSwObrui1dkrxnOqd3QtbUOFmYRmvUxX+xQfSNu/OU9TFf7FB9I2785YbA6AmB0BPq6fPcZn1MV/sUH0jbvzk9TFf7FB9I2785YXA6AmB0BPq6fPcZr1MV/sUH0jbvzk9TFf7FB9I2785YXA6AmB0J9XT57mWZ9S9f7FB9I2785PUvX+xQfSNu/OWGwOgKYHQFOPT57plmvUvX+xU/0jbvzk9S9f7FT/AEjbvzlhcDoCYHQE+rp89xmvUxWja8UkTed8lztzWjz/APVXqyz0MPfVlzhfz8RbAayZ46ONIDGefJWAwOhExPMZu5X/AF4TR0cIoqJxBfE1xkmqXDc+eU7X9TdjR0bMrCqIkREIZTKiKiooigIoiIqKIgIiiCqr+UQeyiKLTSooigqiKZQVFMoiKplFEFyiiIKiiiguUUREVFEygIoiCooiiCKIgqKIgqimUyiLlFEQeymVEWm1RTKIKoiiiKiiIKomVEFRREFyoiiiKiiIKiimUFRTKIiqZURQXKKIgqiIgIiICIiD1UURaaVFERFyoiigqKIguVFEygqKIiKplRFBcooiCqIiAiIgIiICIiAiIgIiICIiD+0RFVRERAREREREQRERAREUBERAREQEREBERAREQEREBERAREQEREH/2Q==",
-  "c": "كرة قدم",
-  "s": [
-    {
-      "n": "beIN Sport 1",
-      "u": "https://vg162.adcdsd123321.shop/1.m3u8",
-      "t": "v"
-    },
-    {
-      "n": "beIN Sport 2",
-      "u": "https://vg162.adcdsd123321.shop/2.m3u8",
-      "t": "v"
-    },
-    {
-      "n": "beIN Sport 3",
-      "u": "https://vg162.adcdsd123321.shop/3.m3u8",
-      "t": "v"
-    },
-    {
-      "n": "beIN Sport 4",
-      "u": "https://vg162.adcdsd123321.shop/4.m3u8",
-      "t": "v"
-    },
-    {
-      "n": "beIN Sport 5",
-      "u": "https://vg162.adcdsd123321.shop/5.m3u8",
-      "t": "v"
-    }
-  ]
-},
-  {
-    "n": "Alwan sport 1",
-    "logo": "https://www.newsroom.info/Upload/libfiles/55/4/385.jpeg",
-    "s": [
-      {
-    "n": "4k",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395875.m3u8",
-    "t": "v"
-  },
-  {
-    "n": "HD",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395869.m3u8",
-    "t": "v"
-  },
-  {
-    "n": "SD",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395863.m3u8",
-    "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Alwan sport 2",
-"logo": "https://www.newsroom.info/Upload/libfiles/55/4/385.jpeg",
-    "c": "رياضة إضافي",
-    "s": [
-      {
-    "n": "4k",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395876.m3u8",
-    "t": "v"
-  },
-  {
-    "n": "HD",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395870.m3u8",
-    "t": "v"
-  },
-  {
-    "n": "SD",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395864.m3u8",
-    "t": "v"
-
-      }
-    ]
-  },
-  {
-    "n": "Alwan sport 3",
-"logo": "https://www.newsroom.info/Upload/libfiles/55/4/385.jpeg",
-    "c": "رياضة إضافي",
-    "s": [
-      {
-    "n": "4k",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395877.m3u8",
-    "t": "v"
-  },
-  {
-    "n": "HD",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395871.m3u8",
-    "t": "v"
-  },
-  {
-    "n": "SD",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395865.m3u8",
-    "t": "v"
-
-      }
-    ]
-  },
-  {
-    "n": "Alwan sport 4",
-    "logo": "https://www.newsroom.info/Upload/libfiles/55/4/385.jpeg",
-    "c": "كرة قدم",
-    "s": [
-      {
-
-     "n": "4k",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395878.m3u8",
-    "t": "v"
-  },
-  {
-    "n": "HD",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395872.m3u8",
-    "t": "v"
-  },
-  {
-    "n": "SD",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395866.m3u8",
-    "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Alwan sport 5",
-    "logo": "https://www.newsroom.info/Upload/libfiles/55/4/385.jpeg",
-    "c": "كرة قدم",
-    "s": [
-      {
-    "n": "4k",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395879.m3u8",
-    "t": "v"
-  },
-  {
-    "n": "HD",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395873.m3u8",
-    "t": "v"
-  },
-  {
-    "n": "SD",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395867.m3u8",
-    "t": "v"
-
-      }
-    ]
-  },
-  {
-    "n": "Alwan sport 6",
-"logo": "https://www.newsroom.info/Upload/libfiles/55/4/385.jpeg",
-    "c": "كرة قدم",
-    "s": [
-      {
-    "n": "4k",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395880.m3u8",
-    "t": "v"
-  },
-  {
-    "n": "HD",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395874.m3u8",
-    "t": "v"
-  },
-  {
-    "n": "SD",
-    "u": "http://vlc.news:9000/live/724457699526/9562674673473/395868.m3u8",
-    "t": "v"
-      }
-    ]
-  },
-       {
-    "n": "إذاعة الروضة الحسينية المقدسة",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbcHDr3PWkZ56dMyyLOrGCIY5gKs_F3n0xFLADEQZTMQ&s=10",
-    "c": "راديو",
-    "s": [
-      {
-        "n": "سيرفر 1 ",
-        "u": "https://www.imamhussain-fm.com/radio/stream",
-        "t": "v"
-      }
-    ]
-  },
-     {
-    "n": "راديو المستقبل",
-  "logo": "https://scontent.fnjf34-1.fna.fbcdn.net/v/t39.30808-6/283888942_1621030208276792_3288927549186956606_n.jpg?stp=dst-jpg_tt6&cstp=mx828x828&ctp=s828x828&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=uMhTMO_dFx8Q7kNvwGZsnlP&_nc_oc=AdqSp5LIbmOZpZCezW2qLw2qYlJuQB9I7VnqNfVcpMDcbvtiabtlp6gYqYmOrgT7pFM&_nc_zt=23&_nc_ht=scontent.fnjf34-1.fna&_nc_gid=mCz3yAJ5MDJGXFoOtuInZA&_nc_ss=7b289&oh=00_AQK_vuX7I22xHiehPvZnglEFfEdbceiHt36IJ_RS2RXSsQ&oe=6ABC3566",
-    "c": "راديو",
-    "s": [
-      {
-        "n": "سيرفر 1 ",
-        "u": "https://edge.mixlr.com/channel/vnvcj",
-        "t": "v"
-      }
-    ]
-  },
-    {
-    "n": "TEST 1",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKS9RoTs5X8uAfhO6pReJQVR4Hco7tC6X3-IpeoluyfA&s=10",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1",
-        "u": "https://live-tv-116849026166.europe-west1.run.app/api/special-stream/live/4732712/master.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "TEST 2",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKS9RoTs5X8uAfhO6pReJQVR4Hco7tC6X3-IpeoluyfA&s=10",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1",
-        "u": "https://live-tv-116849026166.europe-west1.run.app/api/special-stream/live/4742076/master.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "TEST ",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKS9RoTs5X8uAfhO6pReJQVR4Hco7tC6X3-IpeoluyfA&s=10",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "2 سيرفر (للانترنت الضعيف)",
-        "u": "https://adam-bein.vercel.app/api/channel?ch=beee1",
-        "t": "v"
-      },
-      {
-        "n": "3 سيرفر  ",
-        "u": "https://ss.oz-tv.site/bein_sport_1/tracks-v1a1/mono.m3u8?token=NjNhNTk1NzUwOWRmYTJhNGY5Y2E4Y2Y4NWI5YWViY2NlNzYyYjExMmQyODlmZmZjYWIzZDY3NDdmNWI4NDcxMTE5OWNjMDVlMTAwYjU4Y2Q1OTNmZTM5ZDc2Y2M3ZDMxLTE1NC4xODMuOTUuNTQtMTc4ODc5NjQwNi0xNzg4ODE4MDA2",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 4  ",
-        "u": "https://prod-fastly-eu-central-1.video.pscp.tv/Transcoding/v1/hls/iFTcdW8PJuMi3mJ7XqBvJF0g-JuV4Q2zLjNm0s42x2L3JLYDgzeuqnbY0NWgBi8sUKgEaq5zrycBORuVqOp-jQ/non_transcode/eu-central-1/periscope-replay-direct-prod-eu-central-1-public/master_dynamic_highlatency.m3u8?type=live",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 5",
-        "u": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PE7C639D6VY8TCQQ4BYRZT7X/2523/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 6",
-        "u": "http://fc1qlunj.tvclub.xyz/iptv/275EP3V8V4MZHG8KQGLFDPSK/30200/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 7",
-        "u": "http://f91a683f.ucomist.net/iptv/5RP4Z8B75ECLUA/31568/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 8",
-        "u": "http://b84203c4.ottrast.com/iptv/LY9PHWZHRXA5SE/31568/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 9",
-        "u": "http://b1d98e28.amazzin.pw/iptv/CN5Y444G9H77QSKXU2V6SEW7/6566/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 10",
-        "u": "http://mmhiktxe.nexeraso.top/iptv/5G5LB3LYFYA9P2/2492/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 11",
-        "u": "http://f5944e6a.edemist.com/iptv/9EMB9V8Z6Z8CB7/31578/index.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Test",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKS9RoTs5X8uAfhO6pReJQVR4Hco7tC6X3-IpeoluyfA&s=10",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1",
-        "u": "https://news.zentigo.online/albaplayer/menz/?serv=1",
-        "t": "i"
-      },
-      {
-        "n": "سيرفر 2",
-        "u": "http://ztf5jtil.zyntras.top/iptv/KLEYQYC7TPZ8G7W822WQCXNQ/6124/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 3",
-        "u": "http://ztf5jtil.zyntras.top/iptv/KLEYQYC7TPZ8G7W822WQCXNQ/270/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 4",
-        "u": "http://ztf5jtil.zyntras.top/iptv/KLEYQYC7TPZ8G7W822WQCXNQ/271/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 5",
-        "u": "http://bhkb93ji.lunexas.top/iptv/R2TUZXS9ZXKK7G4D367R4ZNN/20166/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 6",
-        "u": "http://b1d98e28.amazzin.pw/iptv/CN5Y444G9H77QSKXU2V6SEW7/16025/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 7",
-        "u": "http://b84203c4.ottrast.com/iptv/LY9PHWZHRXA5SE/7269/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 8",
-        "u": "http://iyh5mlxw.klaipedalt.org/iptv/Q9HCQVD66DX86T/2561/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 9",
-        "u": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/FU4CGXPMSELRBH9ZM8WPEQN6/31602/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 10",
-        "u": "http://itmg2urv.akciatv.ru/iptv/SCWLD8275RXLQ8/2532/index.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 11",
-        "u": "http://c3d09d96.ucomist.net/iptv/GFGDU5GN37YRF8/7263/index.m3u8",
-        "t": "v"
       }
     ]
   },
@@ -543,32 +150,10 @@
     ]
   },
   {
-    "n": " فيلم شباب البومب الجزء 3",
-"logo": "https://upload.wikimedia.org/wikipedia/ar/6/6d/%D8%B4%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%A8%D9%88%D9%85%D8%A8_3_%28%D9%81%D9%84%D9%85%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1",
-        "u": "https://github.com/ossamasal2012/yalla-data/releases/download/1.0/shabab-bomb-3.mp4",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 2",
-        "u": "https://server45-hzfi.freeconvert.com/task/6a8df13245ec4a4036bb8643/compressed-%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%A8%D9%88%D9%85%D8%A8-3-2026-WEB-DL---%5Br.cimalight.co%5D_1080p.mp4",
-        "t": "v"
-      }
-    ]
-  },
-  {
     "n": "قناة ريال مدريد",
     "logo": "https://i.imgur.com/5pMo7dL.png",
     "c": "كرة قدم",
     "s": [
-      {
-        "n": "تعليق انجليزي",
-        "u": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
-        "t": "v"
-      },
       {
         "n": "تعليق اسباني",
         "u": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
@@ -584,18 +169,6 @@
       {
         "n": "سيرفر 1",
         "u": "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": " STC SPORT ",
-      "logo": "https://yt3.googleusercontent.com/FQcv55usj6VQlh-UgJY7MNK63fs-hCdrlgv09lzkYDKl0VPW0IV6w8Nd4sQiP6QAInj95xMEYg=s160-c-k-c0x00ffffff-no-rj",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1",
-        "u": "https://yuy7ygugyvtdd.koragoal.it.com/live/h1.m3u8",
         "t": "v"
       }
     ]
@@ -677,139 +250,6 @@
       }
     ]
   },
-                  {
-    "n": "راديو فيروز",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTee_XTIOSFZR5SUb3LWLzvwQTWgWHkT4uyQrCu9u_wuQ&s=10",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": " سيرفر 1",
-        "u": "https://stream-204.surfernetwork.com/zv3e5wykprhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6djNlNXd5a3ByaHZ2IiwiaG9zdCI6InN0cmVhbS0yMDQuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJRX1QxLXdGTVNNbUVpamhBdWVWMGd3IiwiaWF0IjoxNzkzOTk3NzMzLCJleHAiOjE3OTM5OTc3OTN9.bXXSQbY6UX52nwqH7p9ALA9HeVzOJSlkLHAl67oUs_g",
-        "t": "v"
-      }
-    ]
-  },
-                {
-    "n": "راديو بابل",
-      "logo": "https://oss-us.fileget.net/tingfm/img/l/0/31910.v8.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": " سيرفر 1",
-        "u": "https://eu7.fastcast4u.com/proxy/babylonarabia?mp=%2F1",
-        "t": "v"
-      }
-    ]
-  },
-     
-              {
-    "n": "راديو السراج",
-      "logo": "data:image/png;base64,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",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": " سيرفر 1",
-        "u": "https://eu4.fastcast4u.com/proxy/aabdul00?mp=/1",
-        "t": "v"
-      }
-    ]
-  },
-            {
-    "n": "Times Square Radio",
-      "logo": "https://nasmat.app/logos/hand-iq-times.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": " سيرفر 1",
-        "u": "https://edge.mixlr.com/channel/slpyo",
-        "t": "v"
-      }
-    ]
-  },
-          {
-    "n": "راديو شناشيل ",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu9ucfdemTSXUORQAs7ASSiJ0otpjXYBaQHbV-PnoOmg&s=10",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": " سيرفر 1",
-        "u": "https://stream-281.surfernetwork.com/a33ka0d94p8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhMzNrYTBkOTRwOHV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJnNXd5OW43NVIyNlF2cS1zaGxiN1JnIiwiaWF0IjoxNzkzOTk0MTkxLCJleHAiOjE3OTM5OTQyNTF9.nIEDx8buUtUsySQ0DcjXzU0Ne7r-0WghQHAjlt4rgXo",
-        "t": "v"
-      }
-    ]
-  },
-        {
-    "n": "راديو دجلة ",
-    "logo": "https://nasmat.app/logos/hand-iq-dijla.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": " سيرفر 1",
-        "u": "https://listen.radioking.com/radio/96766/stream/136030",
-        "t": "v"
-      }
-    ]
-  },
-      {
-    "n": "راديو اصوات عصافير",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3gUYp3nHy_a4GfSErugAzXS4LdgoaYzoB0SCY_4SrmQ&s=10",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": " سيرفر 1",
-        "u": "https://a1.radio.co/s5c5da6a36/listen",
-        "t": "v"
-      }
-    ]
-  },
-        {
-    "n": "راديو اصوات مطر",
-      "logo": "data:image/jpeg;base64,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",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": " سيرفر 1",
-        "u": "https://play.streamafrica.net/rainandthunder",
-        "t": "v"
-      }
-    ]
-  },
-    {
-    "n": "راديو الرشيد - بغداد",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfEZVoQizbb6aSl6O7TczgL9LhUNgcjNFvYLzMOMf-8w&s=10",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": " سيرفر 1",
-        "u": "https://streaming.shoutcast.com/alrasheed-fm",
-        "t": "v"
-      }
-    ]
-  },
-    {
-    "n": "راديو الرشيد - البصرة",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsITNXE5eX3jhMZtWQ40tXOe393J8dHG9cHfliJugJ2w&s=10",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": " سيرفر 1",
-        "u": "https://streaming.shoutcast.com/alrasheed-fm-basra",
-        "t": "v"
-      }
-    ]
-  },
-    {
-    "n": "راديو الرشيد - كركوك",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKM2cFzfAGtfAMBOqODJQeB85q4LzDLnQgS8VYLPjfKA&s=10",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": " سيرفر 1",
-        "u": "https://streaming.shoutcast.com/alrasheed-kirkuk",
-        "t": "v"
-      }
-    ]
-  },
   {
     "n": "STARS PLAY SPORT",
     "logo": "https://media.appgoblin.info/app-icons/962284784/96c1693e96c1333e_128.png",
@@ -852,337 +292,18 @@
     "c": "كرة قدم",
     "s": [
       {
-        "n": "سيرفر 1 (esite-lab)",
+        "n": "سيرفر 1",
         "u": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
         "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "العراقية الرياضية",
-    "logo": "https://i.imgur.com/DrrlxTO.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (API)",
+      },
+     {
+        "n": "سيرفر 1",
         "u": "https://adam-bein.vercel.app/api/channel?ch=iraqiasport",
         "t": "v"
       }
     ]
   },
-  {
-    "n": "Alkass One (1080p)",
-    "logo": "https://i.imgur.com/10mmlha.png",
-    "c": "كرة قدم",
-    "s": [
       {
-        "n": "سيرفر 1 (alkassdigital)",
-        "u": "https://liveeu-gcp.alkassdigital.net/alkass1-p/main.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Alkass Two (1080p)",
-    "logo": "https://i.imgur.com/8w61kFX.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (alkassdigital)",
-        "u": "https://liveeu-gcp.alkassdigital.net/alkass2-p/main.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Alkass Three (1080p)",
-    "logo": "https://i.imgur.com/d57BdFh.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (alkassdigital)",
-        "u": "https://liveeu-gcp.alkassdigital.net/alkass3-p/main.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Alkass Four (1080p)",
-    "logo": "https://i.imgur.com/iDL65Wu.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (alkassdigital)",
-        "u": "https://liveeu-gcp.alkassdigital.net/alkass4-p/main.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Alkass Five (1080p)",
-    "logo": "https://i.imgur.com/6RGNGsM.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (alkassdigital)",
-        "u": "https://liveeu-gcp.alkassdigital.net/alkass5-p/main.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Alkass Six (1080p)",
-    "logo": "https://i.imgur.com/CrPSPSC.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (alkassdigital)",
-        "u": "https://liveeu-gcp.alkassdigital.net/alkass6-p/main.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Alkass SHOOF (1080p)",
-    "logo": "https://www.alkass.net/assets/images/shoof-promo.jpg",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (alkassdigital)",
-        "u": "https://liveeu-gcp.alkassdigital.net/shooflive/main.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Alkass SHOOF 2 (1080p)",
-    "logo": "https://www.alkass.net/assets/images/shoof-promo.jpg",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (alkassdigital)",
-        "u": "https://liveeu-gcp.alkassdigital.net/shooflive2/main.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "AS3 Sport TV (1080p)",
-    "logo": "https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (as3sport)",
-        "u": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Bahrain Sports 1 (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/fBpLsbC.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (streamlock)",
-        "u": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Bahrain Sports 2 (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/ZkuZmIo.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (streamlock)",
-        "u": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "beIN Sports XTRA en Espanol (1080p)",
-    "logo": "https://i.imgur.com/V562tpO.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (cloudfront)",
-        "u": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "Cricket Gold (1080p)",
-    "logo": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (sofast)",
-        "u": "https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "DAZN Combat (1080p)",
-    "logo": "https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (amagi)",
-        "u": "https://dazn-combat-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-dazn-combat-rakuten/CDN/master.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "DSports Uruguay",
-    "logo": "https://i.imgur.com/2PoEm1x.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (cooks)",
-        "u": "https://cors-proxy.cooks.fyi/http://147.135.114.221:8001/play/a00m/index.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "FB TV",
-    "logo": "https://i.imgur.com/qBVqtYd.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (rocketcdn)",
-        "u": "http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "FIFA+ (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (wurl)",
-        "u": "https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "FIFA+ French (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (wurl)",
-        "u": "https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "FIFA+ German (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (wurl)",
-        "u": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "FIFA+ Hispanic America (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (wurl)",
-        "u": "https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "FIFA+ Italy (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (wurl)",
-        "u": "https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "FIFA+ Portuguese (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (wurl)",
-        "u": "https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "FIFA+ Spain (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (wurl)",
-        "u": "https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "FIFA+ United States (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (cloudfront)",
-        "u": "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "FIFA+ Women (720p)",
-    "logo": "https://i.ibb.co/LhpwRm8V/GB3800009-F0-20251028-T010335-SQUARE.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (wurl)",
-        "u": "https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "ACCDN (1080p)",
-    "logo": "https://yt3.googleusercontent.com/ytc/AIdro_ln0vPd4At0mwojq0cEF5XucwIlaFVoW4ICbftzGmJXdP0=s160-c-k-c0x00ffffff-no-rj",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1 (amagi)",
-        "u": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
-        "t": "v"
-      }
-    ]
-  },
-  {
     "n": "MBC 1",
     "logo": "https://i.imgur.com/CiA3plN.png",
     "c": "mbc",
@@ -1400,17 +521,138 @@
     ]
   },
   {
-    "n": "CN ARABIA",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
+    "n": "Bahrain Sports 1 (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/fBpLsbC.png",
     "c": "كرة قدم",
     "s": [
       {
-        "n": "1 سيرفر ",
-        "u": "https://tv.qanwatlive.com/2025/03/blog-post.html",
-        "t": "i"
+        "n": "سيرفر 1 (streamlock)",
+        "u": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+        "t": "v"
       }
     ]
   },
+  {
+    "n": "Bahrain Sports 2 (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/ZkuZmIo.png",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "سيرفر 1 (streamlock)",
+        "u": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "FIFA+ (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "سيرفر 1 (wurl)",
+        "u": "https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "FIFA+ French (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "سيرفر 1 (wurl)",
+        "u": "https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "FIFA+ German (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "سيرفر 1 (wurl)",
+        "u": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "FIFA+ Hispanic America (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "سيرفر 1 (wurl)",
+        "u": "https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "FIFA+ Italy (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "سيرفر 1 (wurl)",
+        "u": "https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "FIFA+ Portuguese (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "سيرفر 1 (wurl)",
+        "u": "https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "FIFA+ Spain (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "سيرفر 1 (wurl)",
+        "u": "https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "FIFA+ United States (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "سيرفر 1 (cloudfront)",
+        "u": "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "FIFA+ Women (720p)",
+    "logo": "https://i.ibb.co/LhpwRm8V/GB3800009-F0-20251028-T010335-SQUARE.png",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "سيرفر 1 (wurl)",
+        "u": "https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
   {
     "n": "beIN Baraem HD",
     "logo": "https://i.imgur.com/7woV4Cz.png",
@@ -1519,44 +761,6 @@
       }
     ]
   },
-
-  {
-    "n": "RMC Sport 1",
-    "logo": "https://i.imgur.com/NsFTG7u.png",
-    "c": "Sports",
-    "s": [
-      {
-        "n": "سيرفر 1 (bottledesk)",
-        "u": "http://stream.bottledesk.net/p/cmdZIFlQODg6NS0HGA/index.m3u8?token==",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "RMC Sport 2",
-    "logo": "https://i.imgur.com/nZd8aPo.png",
-    "c": "Sports",
-    "s": [
-      {
-        "n": "سيرفر 1 (bottledesk)",
-        "u": "http://stream.bottledesk.net/p/cmdZIFlQODg6NS0EGA/index.m3u8?token==",
-        "t": "v"
-      }
-    ]
-  },
-  {
-    "n": "RMC Sport 3",
-    "logo": "https://i.imgur.com/37GNibZ.png",
-    "c": "Sports",
-    "s": [
-      {
-        "n": "سيرفر 1 (bottledesk)",
-        "u": "http://stream.bottledesk.net/p/cmdZIFlQODg6NS0FGA/index.m3u8?token==",
-        "t": "v"
-      }
-    ]
-  },
-
   {
     "n": "AlBilad Algérie",
     "logo": "https://i.imgur.com/7c1JjCd.png",
