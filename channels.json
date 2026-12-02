@@ -58,16 +58,6 @@
         "t": "v"
       },
       {
-        "n": "سيرفر 2",
-        "u": "https://vg162.adcdsd123321.shop/7.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 3",
-        "u": "https://liveyalh.blogspot.com/p/bein1.html",
-        "t": "i"
-      },
-      {
         "n": "سيرفر 3",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee1",
         "t": "v"
@@ -79,16 +69,6 @@
     "logo": "https://i.imgur.com/vUJZSvs.png",
     "c": "كرة قدم",
     "s": [
-      {
-        "n": "سيرفر 1",
-        "u": "https://vg162.adcdsd123321.shop/8.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 2",
-        "u": "https://liveyalh.blogspot.com/p/bein2.html",
-        "t": "i"
-      },
       {
         "n": "سيرفر 3",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee2",
@@ -102,16 +82,6 @@
     "c": "كرة قدم",
     "s": [
       {
-        "n": "1 سيرفر ",
-        "u": "https://vg162.adcdsd123321.shop/9.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 2",
-        "u": "https://liveyalh.blogspot.com/p/bein3.html",
-        "t": "i"
-      },
-      {
         "n": "سيرفر 3",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee3",
         "t": "v"
@@ -123,16 +93,6 @@
     "logo": "https://i.imgur.com/vwAgJNi.png",
     "c": "كرة قدم",
     "s": [
-      {
-        "n": "سيرفر 1",
-        "u": "https://vg162.adcdsd123321.shop/10.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 2",
-        "u": "https://liveyalh.blogspot.com/p/bein4.html",
-        "t": "i"
-      },
       {
         "n": "سيرفر 3",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee4",
@@ -146,16 +106,7 @@
     "c": "كرة قدم",
     "s": [
       {
-        "n": "سيرفر 1",
-        "u": "https://vg162.adcdsd123321.shop/11.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 2",
-        "u": "https://liveyalh.blogspot.com/p/bein5.html",
-        "t": "i"
-      },
-      {
+
         "n": "سيرفر 3",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee5",
         "t": "v"
