@@ -8,6 +8,11 @@
         "n": "سيرفر 1",
         "u": "https://183.giatvcdn.com/giatv/giatv-avasporttestkrdtv4/avasporttestkrdtv4/chunks.m3u8",
         "t": "v"
+      },
+        {
+           "n": "سيرفر 2",
+        "u": "https://912acsss8af382.siiir.online/playerv5.php?match=4750768&key=9f39972b67d6ce22189507d008acwc26",
+        "t": "i"  
       }
     ]
   },
