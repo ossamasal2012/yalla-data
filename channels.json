@@ -23,33 +23,48 @@
       }
     ]
   },
-  {
-    "n": "beIN Sport 1",
-    "logo": "https://i.imgur.com/Vtk2cGI.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1",
-        "u": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 2",
-        "u": "https://ayassport.776740.ir.cdn.ir/hls2/bein1.m3u8",
-        "t": "v"
-      },
-      { 
-        "n": "سيرفر 3",
-        "u": "https://balance.footballii.ir/hls2/bein1.m3u8",
-        "t": "v"
-      },
-      {
-        "n": "سيرفر 4",
-        "u": "https://adam-bein.vercel.app/api/channel?ch=beee1",
-        "t": "v"
-      }
-    ]
-  },
+{
+  "n": "beIN Sport 1",
+  "logo": "https://i.imgur.com/Vtk2cGI.png",
+  "c": "كرة قدم",
+  "s": [
+    {
+      "n": "سيرفر 1",
+      "u": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
+      "t": "v"
+    },
+    {
+      "n": "سيرفر 2",
+      "u": "https://ayassport.776740.ir.cdn.ir/hls2/bein1.m3u8",
+      "t": "v"
+    },
+    {
+      "n": "سيرفر 3",
+      "u": "https://balance.footballii.ir/hls2/bein1.m3u8",
+      "t": "v"
+    },
+    {
+      "n": "سيرفر 4",
+      "u": "https://adam-bein.vercel.app/api/channel?ch=beee1",
+      "t": "v"
+    },
+    {
+      "n": "سيرفر 5",
+      "u": "https://watch.chababhwara.com/live1/master.m3u8",
+      "t": "v"
+    },
+    {
+      "n": "سيرفر 6",
+      "u": "https://hls.buzworld.site/live1/master.m3u8",
+      "t": "v"
+    },
+    {
+      "n": "سيرفر 7",
+      "u": "https://11iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8",
+      "t": "v"
+    }
+  ]
+},
   {
     "n": "beIN Sport 2",
     "logo": "https://i.imgur.com/vUJZSvs.png",
@@ -62,18 +77,33 @@
       }
     ]
   },
-  {
-    "n": "beIN Sport 3",
-    "logo": "https://i.imgur.com/UYSMao3.png",
-    "c": "كرة قدم",
-    "s": [
-      {
-        "n": "سيرفر 1",
-        "u": "https://adam-bein.vercel.app/api/channel?ch=beee3",
-        "t": "v"
-      }
-    ]
-  },
+{
+  "n": "beIN Sport 3",
+  "logo": "https://i.imgur.com/UYSMao3.png",
+  "c": "كرة قدم",
+  "s": [
+    {
+      "n": "سيرفر 2",
+      "u": "https://hls.buzworld.site/live3/master.m3u8",
+      "t": "v"
+    },
+    {
+      "n": "سيرفر 3",
+      "u": "https://11iptv.s3.us-east-1.amazonaws.com/bein3/720p/manifest.m3u8",
+      "t": "v"
+    },
+    {
+      "n": "سيرفر 4",
+      "u": "https://watch.chababhwara.com/live3/master.m3u8",
+      "t": "v"
+        },
+    {
+            "n": "سيرفر 1",
+      "u": "https://adam-bein.vercel.app/api/channel?ch=beee3",
+      "t": "v"
+    }
+  ]
+},
   {
     "n": "beIN Sport 4",
     "logo": "https://i.imgur.com/vwAgJNi.png",
