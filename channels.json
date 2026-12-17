@@ -8,6 +8,33 @@
         "n": "سيرفر 1",
         "u": "https://hls.buzworld.site/live2/master.m3u8",
         "t": "v"
+      },
+        {
+               "n": "سيرفر 2",
+        "u": "https://iraqmaxprro.cc.cd/drama/live_tv_panel_985d709fdd1ab07f9f51c32558b49a50.m3u8?s=HD",
+        "t": "v"
+      },
+        {
+               "n": "سيرفر 3",
+        "u": "https://iraqmaxprro.cc.cd/drama/live_tv_panel_985d709fdd1ab07f9f51c32558b49a50.m3u8?s=Backup",
+        "t": "v"
+      },
+        {
+               "n": "سيرفر 4",
+        "u": "https://y.kkkooora1.com/cdn/live3/master.m3u8",
+        "t": "v"
+      },
+        {
+                  "n": "سيرفر 5",
+        "u": "https://iraqmaxprro.cc.cd/aya/parser_sport_23__parser_sport_23__7/0.m3u8",
+        "t": "v"
+      },
+        {
+                    "n": "سيرفر 6",
+        "u": "https://iraqmaxprro.cc.cd/aya/parser_sport_23__parser_sport_23__7/2.m3u8",
+        "t": "v"
+      },
+        {
         }
      ]
   },
