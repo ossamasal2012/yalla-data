@@ -1,0 +1,53 @@
+name: Update Alwan channels
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Channel keys (optional): alwan1..alwan8, ava, nrt, aso, falcon1..falcon3, thamania1..thamania3"
+        required: false
+        type: string
+        default: ""
+  schedule:
+    - cron: "*/30 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-alwan-channels
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Extract and verify Alwan links
+        env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          set -euo pipefail
+          args=()
+          if [[ -n "$ONLY" ]]; then args+=(--only "$ONLY"); fi
+          python scripts/update_alwan.py "${args[@]}"
+      - name: Commit verified channel updates
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- channels.json; then
+            echo "No verified channel changes. Existing links were kept."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add channels.json
+          git commit -m "تحديث روابط قنوات Alwan الموثقة"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
