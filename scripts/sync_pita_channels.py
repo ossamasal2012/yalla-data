@@ -136,14 +136,14 @@ def convert_channel(source_channel: dict[str, Any], destination_name: str) -> li
 def validate_destination(data: Any) -> list[dict[str, Any]]:
     if not isinstance(data, list) or len(data) < 100:
         raise ValueError("channels.json is not a valid channel array")
-    seen_names: set[str] = set()
+    target_names = {name.casefold() for _, name in TARGETS}
+    target_counts: dict[str, int] = {}
     for channel in data:
         if not isinstance(channel, dict) or not isinstance(channel.get("n"), str):
             raise ValueError("Invalid channel record")
         key = channel["n"].strip().casefold()
-        if key in seen_names:
-            raise ValueError(f"Duplicate destination channel name: {channel['n']}")
-        seen_names.add(key)
+        if key in target_names:
+            target_counts[key] = target_counts.get(key, 0) + 1
         servers = channel.get("s", [])
         if not isinstance(servers, list):
             raise ValueError(f"Invalid server list for {channel['n']}")
@@ -154,6 +154,9 @@ def validate_destination(data: Any) -> list[dict[str, Any]]:
             if server["u"] in urls:
                 raise ValueError(f"Duplicate server URL in {channel['n']}")
             urls.add(server["u"])
+    duplicates = [name for name, count in target_counts.items() if count > 1]
+    if duplicates:
+        raise ValueError("Duplicate target channel names: " + ", ".join(duplicates))
     return data
 
 
