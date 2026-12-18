@@ -35,8 +35,8 @@ for n in range(1, 9):
         "category": "كرة قدم",
     }
 TARGETS.update({
-    "ava": {"source_names": ["AVA SPORT"], "display": "AVA SPORT", "aliases": ["AVA SPORT"], "category": "كرة قدم"},
-    "nrt": {"source_names": ["NRT SPORT"], "display": "NRT SPORT", "aliases": ["NRT SPORT"], "category": "كرة قدم"},
+    "ava": {"source_names": ["AVA", "AVA SPORT"], "display": "AVA SPORT", "aliases": ["AVA SPORT"], "category": "كرة قدم"},
+    "nrt": {"source_names": ["NRT", "NRT SPORT"], "display": "NRT SPORT", "aliases": ["NRT SPORT"], "category": "كرة قدم"},
     "aso": {"source_names": ["ASO SPORT"], "display": "ASO SPORT", "aliases": ["ASO SPORT"], "category": "كرة قدم"},
 })
 for n in range(1, 4):
