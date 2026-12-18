@@ -1,5 +1,5 @@
 [
-    {
+  {
     "n": " ريال مدريد",
     "logo": "https://www.newsroom.info/Upload/libfiles/55/4/385.jpeg",
     "c": "كرة قدم",
@@ -9,32 +9,32 @@
         "u": "https://hls.buzworld.site/live2/master.m3u8",
         "t": "v"
       },
-        {
-               "n": "سيرفر 2",
+      {
+        "n": "سيرفر 2",
         "u": "https://iraqmaxprro.cc.cd/drama/live_tv_panel_985d709fdd1ab07f9f51c32558b49a50.m3u8?s=HD",
         "t": "v"
       },
-        {
-               "n": "سيرفر 3",
+      {
+        "n": "سيرفر 3",
         "u": "https://iraqmaxprro.cc.cd/drama/live_tv_panel_985d709fdd1ab07f9f51c32558b49a50.m3u8?s=Backup",
         "t": "v"
       },
-        {
-               "n": "سيرفر 4",
+      {
+        "n": "سيرفر 4",
         "u": "https://y.kkkooora1.com/cdn/live3/master.m3u8",
         "t": "v"
       },
-        {
-                  "n": "سيرفر 5",
+      {
+        "n": "سيرفر 5",
         "u": "https://iraqmaxprro.cc.cd/aya/parser_sport_23__parser_sport_23__7/0.m3u8",
         "t": "v"
       },
-        {
-                    "n": "سيرفر 6",
+      {
+        "n": "سيرفر 6",
         "u": "https://iraqmaxprro.cc.cd/aya/parser_sport_23__parser_sport_23__7/2.m3u8",
         "t": "v"
       }
-     ]
+    ]
   },
   {
     "n": " الوان الرياضية لبث جميع المباريات",
@@ -45,8 +45,8 @@
         "n": "سيرفر 1",
         "u": "https://alwanlive.stream/?channel=1",
         "t": "i"
-        }
-     ]
+      }
+    ]
   },
   {
     "n": "beIN Sport News",
@@ -285,7 +285,7 @@
   },
   {
     "n": "سينمانا (ايرثلنك)",
-"logo": "https://img.utdstc.com/icon/56c/c04/56cc044fca039c3078b0e5ea70df9786e9f606134776e92d2a605d08dda0cc9b:100",
+    "logo": "https://img.utdstc.com/icon/56c/c04/56cc044fca039c3078b0e5ea70df9786e9f606134776e92d2a605d08dda0cc9b:100",
     "c": "كرة قدم",
     "s": [
       {
@@ -321,7 +321,7 @@
   },
   {
     "n": "4k بث مباريات ",
-      "logo": "https://images.seeklogo.com/logo-png/32/1/4k-logo-png_seeklogo-328980.png",
+    "logo": "https://images.seeklogo.com/logo-png/32/1/4k-logo-png_seeklogo-328980.png",
     "c": "كرة قدم",
     "s": [
       {
@@ -442,14 +442,14 @@
         "u": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
         "t": "v"
       },
-     {
+      {
         "n": "سيرفر 1",
         "u": "https://adam-bein.vercel.app/api/channel?ch=iraqiasport",
         "t": "v"
       }
     ]
   },
-      {
+  {
     "n": "MBC 1",
     "logo": "https://i.imgur.com/CiA3plN.png",
     "c": "mbc",
@@ -467,7 +467,6 @@
     "c": "mbc",
     "s": [
       {
-
         "n": "سيرفر رئيسي ",
         "u": "http://cloth.orangecord.net/pdf/3051/index.m3u8?token==",
         "t": "v"
@@ -3285,6 +3284,192 @@
         "t": "v"
       }
     ]
+  },
+  {
+    "n": "Alwan Sport 1",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "Alwan تلقائي 1",
+        "u": "https://yusfstore.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "Alwan تلقائي 2",
+        "u": "https://ameditv.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "Alwan تلقائي 3",
+        "u": "https://ameditv.ai.studio/api/proxy?url=https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alwan Sport 2",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "Alwan تلقائي 1",
+        "u": "https://yusfstore.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "Alwan تلقائي 2",
+        "u": "https://ameditv.ai.studio/api/proxy?url=https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alwan Sport 3",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "Alwan تلقائي 1",
+        "u": "https://yusfstore.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "Alwan تلقائي 2",
+        "u": "https://ameditv.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "Alwan تلقائي 3",
+        "u": "https://ameditv.ai.studio/api/proxy?url=https://2cdn.syria-player.info/proxy.php?stream=live/bein3.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alwan Sport 4",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "Alwan تلقائي 1",
+        "u": "https://yusfstore.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "Alwan تلقائي 2",
+        "u": "https://ameditv.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alwan Sport 5",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "Alwan تلقائي 1",
+        "u": "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alwan Sport 6",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "Alwan تلقائي 1",
+        "u": "https://yusfstore.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alwan Sport 7",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "Alwan تلقائي 1",
+        "u": "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "Alwan تلقائي 2",
+        "u": "https://yusfstore.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "AVA SPORT",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "Alwan تلقائي 1",
+        "u": "https://yusfstore.ai.studio/api/proxy?url=https://yusfstore.ai.studio/live/avasport.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "Alwan تلقائي 2",
+        "u": "https://yusfstore.ai.studio/live/avasport.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "NRT SPORT",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "Alwan تلقائي 1",
+        "u": "https://yusfstoresportvip.ai.studio/api/ch/hhs-live.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "Alwan تلقائي 2",
+        "u": "https://yusfstore.ai.studio/live/nrtsport.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "ASO SPORT",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "Alwan تلقائي 1",
+        "u": "https://yusfstore.ai.studio/api/proxy?url=https://yusfstore.ai.studio/live/asosport.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "Alwan تلقائي 2",
+        "u": "https://yusfstore.ai.studio/live/asosport.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "FALCON EYE 1",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "Alwan تلقائي 1",
+        "u": "https://ameditv.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ku/ku/unit/falcone_1/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "FALCON EYE 2",
+    "c": "كرة قدم",
+    "s": [
+      {
+        "n": "Alwan تلقائي 1",
+        "u": "https://yusfstore.ai.studio/api/proxy?url=https://yusfstore.ai.studio/live/falcone2.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "Alwan تلقائي 2",
+        "u": "https://ameditv.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ku/ku/unit/falcone_2/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      }
+    ]
   }
 ]
-
