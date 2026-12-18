@@ -75,8 +75,13 @@
   {
     "n": "beIN Sport News",
     "logo": "https://i.imgur.com/ZNjQzR5.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sport-news-uviea4",
+        "t": "v"
+      },
       {
         "n": "سيرفر 1 (API)",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beeenews",
@@ -87,8 +92,33 @@
   {
     "n": "beIN Sport 1",
     "logo": "https://i.imgur.com/Vtk2cGI.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
+      {
+        "n": "PITA sync 5",
+        "u": "https://2cdn.syria-player.info/play.php?channel=bein1",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 4",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sport-1-server-2-3",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 3",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sport-1-server-1-2",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 2",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
       {
         "n": "سيرفر 1",
         "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
@@ -134,8 +164,23 @@
   {
     "n": "beIN Sport 2",
     "logo": "https://i.imgur.com/vUJZSvs.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
+      {
+        "n": "PITA sync 3",
+        "u": "https://2cdn.syria-player.info/play.php?channel=bein2",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 2",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
       {
         "n": "سيرفر 1",
         "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
@@ -156,8 +201,18 @@
   {
     "n": "beIN Sport 3",
     "logo": "https://i.imgur.com/UYSMao3.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://2cdn.syria-player.info/play.php?channel=bein3",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
       {
         "n": "سيرفر 1",
         "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
@@ -188,8 +243,23 @@
   {
     "n": "beIN Sport 4",
     "logo": "https://i.imgur.com/vwAgJNi.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
+      {
+        "n": "PITA sync 3",
+        "u": "https://2cdn.syria-player.info/play.php?channel=bein4",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 2",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
       {
         "n": "سيرفر 1",
         "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8",
@@ -210,8 +280,23 @@
   {
     "n": "beIN Sport 5",
     "logo": "https://i.imgur.com/2Rha5aY.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
+      {
+        "n": "PITA sync 3",
+        "u": "https://2cdn.syria-player.info/play.php?channel=bein5",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 2",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
       {
         "n": "سيرفر 1",
         "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8",
@@ -232,8 +317,18 @@
   {
     "n": "beIN Sport 6",
     "logo": "https://i.imgur.com/0wBdLYb.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://2cdn.syria-player.info/play.php?channel=bein6",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
       {
         "n": "سيرفر 1",
         "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8",
@@ -254,8 +349,18 @@
   {
     "n": "beIN Sport 7",
     "logo": "https://i.imgur.com/iODFwZi.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://2cdn.syria-player.info/play.php?channel=bein7",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
       {
         "n": "سيرفر 1",
         "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8",
@@ -276,8 +381,18 @@
   {
     "n": "beIN Sport 8",
     "logo": "https://i.imgur.com/CaFEyVn.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://2cdn.syria-player.info/play.php?channel=bein8",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
       {
         "n": "سيرفر 1",
         "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8",
@@ -293,8 +408,18 @@
   {
     "n": "beIN Sport 9",
     "logo": "https://i.imgur.com/RLrMBlm.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://2cdn.syria-player.info/play.php?channel=bein9",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_hd/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      },
       {
         "n": "سيرفر 1",
         "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8",
@@ -387,7 +512,7 @@
   {
     "n": "Thmanyah 1",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Thmanyah_Logo.svg/500px-Thmanyah_Logo.svg.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
       {
         "n": "PITA sync 1",
@@ -404,7 +529,7 @@
   {
     "n": "Thmanyah 2",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Thmanyah_Logo.svg/500px-Thmanyah_Logo.svg.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
       {
         "n": "PITA sync 1",
@@ -421,7 +546,7 @@
   {
     "n": "Thmanyah 3",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Thmanyah_Logo.svg/500px-Thmanyah_Logo.svg.png",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
       {
         "n": "PITA sync 1",
@@ -491,8 +616,18 @@
   {
     "n": "MBC 1",
     "logo": "https://i.imgur.com/CiA3plN.png",
-    "c": "mbc",
+    "c": "mbc;سعودية",
     "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=mbc-1-server-1-2",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=mbc-1-server-0-2",
+        "t": "v"
+      },
       {
         "n": "سيرفر 1",
         "u": "http://cloth.orangecord.net/pdf/3050/index.m3u8?token==",
@@ -503,8 +638,13 @@
   {
     "n": "mbc 2",
     "logo": "https://i.imgur.com/n9mSHuP.png",
-    "c": "mbc",
+    "c": "mbc;سعودية",
     "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/shahid_shaka.php?id=mbc2",
+        "t": "i"
+      },
       {
         "n": "سيرفر رئيسي ",
         "u": "http://cloth.orangecord.net/pdf/3051/index.m3u8?token==",
@@ -520,8 +660,18 @@
   {
     "n": "MBC 3",
     "logo": "https://i.imgur.com/PVt8OPN.png",
-    "c": "mbc",
+    "c": "mbc;أطفال",
     "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/live/shahid_shaka.php?id=mbc3",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=mbc-3-server-0-2",
+        "t": "v"
+      },
       {
         "n": "سيرفر رئيسي ",
         "u": "http://cloth.orangecord.net/pdf/3052/index.m3u8?token==",
@@ -537,8 +687,13 @@
   {
     "n": "MBC 4",
     "logo": "https://i.imgur.com/BcXASJp.png",
-    "c": "mbc",
+    "c": "mbc;سعودية",
     "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=mbc-4-server-0",
+        "t": "v"
+      },
       {
         "n": "سيرفر رئيسي ",
         "u": "http://cloth.orangecord.net/pdf/3053/index.m3u8?token==",
@@ -554,8 +709,13 @@
   {
     "n": "MBC 5",
     "logo": "https://i.imgur.com/fRWaDyF.png",
-    "c": "mbc",
+    "c": "mbc;سعودية",
     "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/shahid_shaka.php?id=mbc5",
+        "t": "i"
+      },
       {
         "n": "سيرفر رئيسي ",
         "u": "http://cloth.orangecord.net/pdf/3054/index.m3u8?token==",
@@ -571,8 +731,13 @@
   {
     "n": "mbc action",
     "logo": "https://i0.wp.com/ksalogo.com/wp-content/uploads/2025/04/MBC-Action.png?fit=1000%2C1000&ssl=1",
-    "c": "mbc",
+    "c": "mbc;سعودية",
     "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=mbc-action-server-0-3",
+        "t": "v"
+      },
       {
         "n": "سيرفر رئيسي ",
         "u": "http://cloth.orangecord.net/pdf/3056/index.m3u8?token==",
@@ -690,8 +855,13 @@
   {
     "n": "mbc max",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/2/20/MBC_Max_Logo.svg?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original",
-    "c": "mbc",
+    "c": "mbc;سعودية",
     "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/shahid_shaka.php?id=mbc_max",
+        "t": "i"
+      },
       {
         "n": "سيرفر رئيسي ",
         "u": "http://cloth.orangecord.net/pdf/sat2MBCMAX/index.m3u8?token==",
@@ -1067,8 +1237,13 @@
   {
     "n": "El Djazair N1",
     "logo": "https://i.imgur.com/jnuu5eN.png",
-    "c": "Algeria TV",
+    "c": "Algeria TV;جزائرية",
     "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/algeria_live.php?id=dzair_tv",
+        "t": "i"
+      },
       {
         "n": "سيرفر 1 (orangecord)",
         "u": "http://cloth.orangecord.net/pdf/sat2ElDjazairN1/index.m3u8?token==",
@@ -1127,8 +1302,13 @@
   {
     "n": "Samira TV",
     "logo": "https://i.imgur.com/XZzINfq.png",
-    "c": "Algeria TV",
+    "c": "Algeria TV;جزائرية",
     "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/arabic-tv-online.php?id=samiratv",
+        "t": "i"
+      },
       {
         "n": "سيرفر 1 (orangecord)",
         "u": "http://cloth.orangecord.net/pdf/sat2SamiraTV/index.m3u8?token==",
@@ -1307,8 +1487,18 @@
   {
     "n": "MBC Masr",
     "logo": "https://i.imgur.com/o2elx0u.png",
-    "c": "MBC",
+    "c": "MBC;مصرية",
     "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/live/shahid_shaka.php?id=mbc_masr",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=mbc-masr-server-0-2",
+        "t": "v"
+      },
       {
         "n": "سيرفر 1 (orangecord)",
         "u": "http://cloth.orangecord.net/pdf/satMBCMASR/index.m3u8?token==",
@@ -1319,8 +1509,13 @@
   {
     "n": "MBC Masr 2",
     "logo": "https://i.imgur.com/KHo7Gtn.png",
-    "c": "MBC",
+    "c": "MBC;مصرية",
     "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/shahid_shaka.php?id=mbc_masr2",
+        "t": "i"
+      },
       {
         "n": "سيرفر 1 (orangecord)",
         "u": "http://cloth.orangecord.net/pdf/satMBCMasr2/index.m3u8?token==",
@@ -3326,11 +3521,11 @@
   },
   {
     "n": "Alwan Sport 1",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
       {
         "n": "PITA sync 1",
-        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_1_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
+        "u": "https://andam.uk/ytlive/alwansport/index.m3u8",
         "t": "v"
       },
       {
@@ -3352,11 +3547,11 @@
   },
   {
     "n": "Alwan Sport 2",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
       {
         "n": "PITA sync 1",
-        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_2_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
+        "u": "https://andam.uk/ytlive/sport1you/index.m3u8",
         "t": "v"
       },
       {
@@ -3375,11 +3570,6 @@
     "n": "Alwan Sport 3",
     "c": "كرة قدم",
     "s": [
-      {
-        "n": "PITA sync 1",
-        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_3_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
-        "t": "v"
-      },
       {
         "n": "Alwan تلقائي 1",
         "u": "https://yusfstore.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/mono.ts.m3u8",
@@ -3402,11 +3592,6 @@
     "c": "كرة قدم",
     "s": [
       {
-        "n": "PITA sync 1",
-        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_4_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
-        "t": "v"
-      },
-      {
         "n": "Alwan تلقائي 1",
         "u": "https://yusfstore.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8",
         "t": "v"
@@ -3423,11 +3608,6 @@
     "c": "كرة قدم",
     "s": [
       {
-        "n": "PITA sync 1",
-        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_5_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
-        "t": "v"
-      },
-      {
         "n": "Alwan تلقائي 1",
         "u": "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
         "t": "v"
@@ -3439,11 +3619,6 @@
     "c": "كرة قدم",
     "s": [
       {
-        "n": "PITA sync 1",
-        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_6_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
-        "t": "v"
-      },
-      {
         "n": "Alwan تلقائي 1",
         "u": "https://yusfstore.ai.studio/api/proxy?url=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/tracks-v1a1/mono.ts.m3u8",
         "t": "v"
@@ -3454,11 +3629,6 @@
     "n": "Alwan Sport 7",
     "c": "كرة قدم",
     "s": [
-      {
-        "n": "PITA sync 1",
-        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_7_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
-        "t": "v"
-      },
       {
         "n": "Alwan تلقائي 1",
         "u": "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
@@ -3473,16 +3643,16 @@
   },
   {
     "n": "AVA SPORT",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
-      {
-        "n": "PITA sync 1",
-        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=https%3A%2F%2Fyusfstore.ai.studio%2Flive%2Favasport.m3u8",
-        "t": "v"
-      },
       {
         "n": "PITA sync 2",
         "u": "https://pita-proxy.khaled26101992.workers.dev/?u=https%3A%2F%2Fsmall-mouse-6148.yusfhaval131.workers.dev%2Fchanles8%2Fplaylist.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=https%3A%2F%2Fyusfstore.ai.studio%2Flive%2Favasport.m3u8",
         "t": "v"
       },
       {
@@ -3499,7 +3669,7 @@
   },
   {
     "n": "NRT SPORT",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
       {
         "n": "PITA sync 1",
@@ -3520,7 +3690,7 @@
   },
   {
     "n": "ASO SPORT",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
       {
         "n": "PITA sync 1",
@@ -3541,7 +3711,7 @@
   },
   {
     "n": "FALCON EYE 1",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
       {
         "n": "PITA sync 1",
@@ -3557,7 +3727,7 @@
   },
   {
     "n": "FALCON EYE 2",
-    "c": "كرة قدم",
+    "c": "كرة قدم;رياضة",
     "s": [
       {
         "n": "PITA sync 1",
@@ -3577,8 +3747,2201 @@
     ]
   },
   {
-    "n": "Alwan Sport 8",
-    "c": "كرة قدم",
+    "n": "FALCON EYE 3",
+    "c": "كرة قدم;رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ku/ku/mtv/mtv_sport/tracks-v1a1/mono.ts.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "الأرضية الجزائرية",
+    "c": "جزائرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/algeria_live.php?id=entv_algerie",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الجزائرية الثالثة",
+    "c": "جزائرية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/arabic-tv-online.php?id=thalitha",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=link-nbe0x3",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "الجزائرية الثانية",
+    "c": "جزائرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/algeria_live.php",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الجزائرية السادسة",
+    "c": "جزائرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/algeria_live.php?id=algerie6",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الفجر الجزائرية",
+    "c": "جزائرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/algeria_live.php?id=el_fadjr_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "النهار تي في",
+    "c": "جزائرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/arabic-tv-online.php?id=alnahartvnews",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الشروق نيوز",
+    "c": "جزائرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/algeria_live.php?id=echorouk_news",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الشروق تي في",
+    "c": "جزائرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/algeria_live.php?id=echorouk_tvhd",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "AL24News",
+    "c": "جزائرية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/algeria_live.php?id=al24news",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=al24news-server-0-5c8ysb",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "قناة الجزائرية ONE",
+    "c": "جزائرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=one-hgco4a",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "الهداف الجزائرية",
+    "c": "جزائرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/algeria_live.php?id=elheddaf",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "البلاد الجزائرية",
+    "c": "جزائرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=elbilad1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الاولى المغربية",
+    "c": "مغربية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/radiant.php?id=aloula1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "العيون",
+    "c": "مغربية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aloula1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "2M monde",
+    "c": "مغربية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/live/shahid_shaka.php?id=2mmonde",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "الرياضية المغربية",
+    "c": "مغربية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=arryadia1",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://snrt.player.easybroadcast.io/events/73_aloula_w1dqfwm",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "MBC Masr Drama",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/radiant.php?id=mbc_masr_drama",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "On Time Sports 1",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=on_time_sports1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "On Time Sports 2",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=on_time_sports2",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الوثائقية المصرية",
+    "c": "مصرية;وثائقية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alwathaeqya",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=link-a1w8tn",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Cima TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/arabic-tv-online.php?id=cima",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Safa TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=safatv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Elnas TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=elnastv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Azhari TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channel.php?id=azharitv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Al Rahma",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alrahma_1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "El Sharq",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=elsharqtv1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Alfath TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alfath_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Watan TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=watanegypt",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "ERTU 1",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=egypt_channel1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Al Masriyah",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=almasriyah",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "ERTU 2",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=al_thaniya",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Egyptian Tv",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=egyptian_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Mekameleen",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=mekameleen_tv1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Al-Nahar",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nahar_tv1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Al-Nahar Drama",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nahar_drama1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Al-Nahar Life",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nahar_life",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Sada Elbalad",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sadaelbalad",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Sada Elbalad2",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=elbaladtv2",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Sada Elbalad Drama",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sadadrama",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "AlKahera WalNas",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alkaherawalnas1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "AlKahera WalNas2",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alkaherawalnas2",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "dmc Live",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dmc_live_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "dmc Drama",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dmc_drama_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "ON Ent",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ontv1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "ON Drama",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=on_drama",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "ON Sport",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=on_sport",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Al Shams",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alshamstv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Maspero Zaman",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=MasperoZaman",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "AlHadath Alyoum",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alhadath_alyoum",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Alshoub TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alshoobtv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "CBC Egypt",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "CBC Drama",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_drama",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Extra News",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_extranews",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Extra Live",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/youtube.php?id=extralivetv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "CBC Sofra",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_sofra",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Al Ahly TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alahly_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Zamalek Sports",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=zamalek",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Alhayat Drama",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alhayat_drama",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "AlHayat TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alhayat_1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Mehwar TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=elmehwar",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Nile Cinema",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_cinema",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Nile Drama",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_drama",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Nile Comedy",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_comedy",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Nile Family",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_family",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Nile Life",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_life",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Nile Culture",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/arabic-tv-online.php?id=nileculture",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Nile Sport",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nilesport",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Nile News",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_news",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Nile TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Alghad TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alghad_alarab",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Panorama drama",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_drama",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Panorama drama 2",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_drama2",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Panorama Film",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_film",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Panorama Food",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_food",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Ten TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=tentv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Mix Bel Araby",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=mixbelaraby",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Mix Bel Araby 1",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=mix_bel_araby",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Mix one",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=mix_one",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Mix TV",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=mix_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Al Qahera News",
+    "c": "مصرية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alqahera_news",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الأقصى",
+    "c": "فلسطينية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aqsatv1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الوطنية 1",
+    "c": "تونسية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=watania1",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=1-server-0-e1db42",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "الوطنية 2",
+    "c": "تونسية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=watania2",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=2-server-0-69e540",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "TF1",
+    "c": "فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=tf1-yqeinw",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "TF1 Series Films",
+    "c": "فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=tf1-series-films-s7a639",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "France 2",
+    "c": "فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=france-2-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "France 3",
+    "c": "فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=france-3-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "France 4",
+    "c": "فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=france-4-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "France 5",
+    "c": "فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=france-5-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "M6",
+    "c": "فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=m6-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "W9",
+    "c": "فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=w9-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "ARTE",
+    "c": "فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=arte-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "CNEWS",
+    "c": "فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=cnews-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "L'Equipe",
+    "c": "فرنسية;رياضة فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=l-equipe-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "القرآن الكريم",
+    "c": "سعودية;إسلامية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=qoran_tv",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=link-2akhqr",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "السنة النبوية",
+    "c": "سعودية;إسلامية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=suna_tv1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الأولى السعودية",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=saudi_1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "القناة الإخبارية",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ekhbariyatv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "KSA Sports 1",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "KSA Sports 2",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport2",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "KSA Sports 3",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport3",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "KSA Sports 4",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport4",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "SBC Channel",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sbc_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة ذكريات",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=thikrayat_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الثقافية",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=saudi_thaqafiya",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "السعودية الآن",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=saudi_now",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة العربية",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alarabiya1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "العربية الحدث",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alarabiya_alhadath1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Alarabiya Business",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alarabiya_business",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Alarabiya Programs",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/radiant.php?id=alarabiya_programs",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Alarabiya English",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/radiant.php?id=al_arabiya_english",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة مكة",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=makkahtv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة دعوة",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/daawah-live.php",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة زاد",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=zad_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة الرسول",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alresoul",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة صاد",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ahl_alquran",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة اقرأ",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=iqraa_arabic",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "اقرأ International",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=iqraa_africa",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة الواقع",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/youtube.php?id=alwaqetv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة ايات",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ayat_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الأماكن دراما",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/arabic-tv-online.php?id=alamakendrama",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "AlKhalijTV",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=al_khalij",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة الشرق",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=asharq_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Asharq News",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/asharq-news-live.php",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة الصحراء",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alsahraatv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة المجد للقرآن الكريم",
+    "c": "سعودية;إسلامية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channel.php?id=almajd_quran",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة المجد",
+    "c": "سعودية;إسلامية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channel.php?id=almajd",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة المجد الوثائقية",
+    "c": "سعودية;وثائقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channel.php?id=almajd_documentary",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة الحديث النبوي",
+    "c": "سعودية;إسلامية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channel.php?id=almajd_hadeeth",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة المجد العلمية",
+    "c": "سعودية;أطفال",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channel.php?id=almajd_scientific",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة مجد للأطفال",
+    "c": "سعودية;أطفال",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channel.php?id=almajd_kids",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة روضة",
+    "c": "سعودية;أطفال",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channel.php?id=almajd_rawda",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة بسمة",
+    "c": "سعودية;أطفال",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channel.php?id=almajd_bassma",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة تغاريد",
+    "c": "سعودية;أطفال",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channel.php?id=almajd_taghreed",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة ماسة",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channel.php?id=almajd_masa",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة المجد الطبيعية",
+    "c": "سعودية;وثائقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channel.php?id=almajd_taabeaa",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "MBC Drama",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=mbc-drama-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "MBC Drama +2",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/shahid_shaka.php?id=mbc_drama_plus",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "MBC Variety",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/shahid_shaka.php?id=mbc_variety",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "MBC Persia",
+    "c": "سعودية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/radiant.php?id=mbc_persia",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "MBC Iraq",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/radiant.php?id=mbciraq_tv_1",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=mbc-iraq-server-0-x16e4f",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "قناة اي نيوز",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=i_news",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة سامراء",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=samarratv1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة الرافدين",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alrafidain",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "القناة التاسعة",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alqanattv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة الفلوجة",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alfallujah_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة العراقية",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aliraqya_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "العراقية الاخبارية",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aliraqya_news",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "العراقية الرياضية",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aliraqya_sport",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Al Rabiaa one",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=alrabiaa_one",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Al Rabiaa two",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=alrabiaa_two",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة البغدادية",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=albaghdadia1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة الرشيد",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alrasheedtv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة السومرية",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/arabic-tv-online.php?id=alsumaria",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة افاق",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=afaqtv_1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "تلفزيون الشرقية",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alsharqiya1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الشرقية الاخبارية",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=charkiyanews1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة الفرات",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alforat",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة التغيير",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=taghier",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة الموصلية",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=almawsleya",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "هنا بغداد",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=honabaghdad",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة دجلة",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dijlahtv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة ان ار تي",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nrt_tv1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "KurdistanTV",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=kurdistan_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة زاكروس",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=zagrosnews",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة الاتجاه",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aletejahtv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Rudaw TV",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=rudawtv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Ishtar TV",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ishtartv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة المسرى",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=almasra",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "قناة بلادي",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=beladitv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "تلفزيون عراق 24",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=iraq24hd",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "UTV العراق",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=utv_iraq",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Kurdsat tv",
+    "c": "عراقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/channels.php?id=104",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الجزيرة",
+    "c": "أخبار",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=server-2-7e87c1",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=server-1-7b87bd",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "BBC العربية",
+    "c": "أخبار",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bbc-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "DW Arabic TV",
+    "c": "أخبار",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/arabic-tv-online.php?id=dwtvarabia",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=dw-arabic-tv-server-1-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Al Ghad TV",
+    "c": "أخبار",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=al-ghad-tv-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "RT روسيا اليوم",
+    "c": "أخبار",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=rt-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Al Mayadeen",
+    "c": "أخبار",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=al-mayadeen-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "المنار",
+    "c": "أخبار",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/radiant.php?id=manartv3",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "التلفزيون العربي",
+    "c": "أخبار",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/radiant.php?id=alarabytv",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=server-1-24741d",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Bein Sport Global",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_fhd/tracks-v1a1/mono.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/tracks-v1a1/mono.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Bein Sport 10",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://2cdn.syria-player.info/play.php?channel=bein10",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Bein Sports Xtra 1 AR",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sports-xtra-1-ar-0x3jzk",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "BBein Sports Xtra 2 AR",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sports-xtra-2-ar-79k7rt",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Sport 1",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_1_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Sport 2",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_2_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Sport 3",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_3_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Sport 4",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_4_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Sport 5",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_5_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Sport 6",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_6_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Sport 7",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http%3A%2F%2Fedge01.cdn.omxx.net%2Flive%2Far%2Fqa%2Fbein%2Fbein_sport_7_hd%2Ftracks-v1a1%2Fmono.ts.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Sport 8",
+    "c": "رياضة",
     "s": [
       {
         "n": "PITA sync 1",
@@ -3588,12 +5951,581 @@
     ]
   },
   {
-    "n": "FALCON EYE 3",
-    "c": "كرة قدم",
+    "n": "Alkass 1",
+    "c": "رياضة",
     "s": [
       {
         "n": "PITA sync 1",
-        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://edge01.cdn.omxx.net/live/ku/ku/mtv/mtv_sport/tracks-v1a1/mono.ts.m3u8",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?r=alkass1",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alkass 2",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?r=alkass2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alkass 3",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?r=alkass3",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alkass 4",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?r=alkass4",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alkass 5",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?r=alkass5",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alkass 6",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?r=alkass6",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alkass 7",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?r=alkass7",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Alkass 8",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?r=alkass8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Sports Shahid",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=https%3A%2F%2Fyusfstore.ai.studio%2Flive%2Fmbc1.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Sports Shahid 2",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=https://yusfstore.ai.studio/live/mbc2.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Sports Shahid 3",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=https://yusfstore.ai.studio/live/mbc3.m3u8",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "الفجر 1",
+    "c": "فلسطينية;رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=alfajertv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الفجر 2",
+    "c": "فلسطينية;رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=alfajertv2",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الفجر 3",
+    "c": "فلسطينية;رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=alfajertv3",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الفجر 4",
+    "c": "فلسطينية;رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=alfajertv4",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الفجر 5",
+    "c": "فلسطينية;رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=alfajertv5",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "السلام",
+    "c": "فلسطينية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=salam_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "IRIB Varzesh",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=irib-varzesh-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "IRIB 3",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=irib-3-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Koora Sport",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://matchora.to/embed/channel/1660411",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://sportsoonline.click/channels/hd/hd4.php",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "MBC_ACTION",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=mbc-action-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "AD SPORT 1 HD",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=ad-sport-1-hd-server-1-2",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?u=http://vlcdc.org:80/lYG1EKR6m8/uXcRu8sQ2S/222",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "AD SPORT 2 HD",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=ad-sport-2-hd-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "الشارقة الرياضية",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=al_sharjah_sport1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "الشارقة الرياضية 2",
+    "c": "رياضة",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/watchtv.php?id=al_sharjah_sport2",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "BEIN SPORT 1 FR",
+    "c": "رياضة فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sport-1-fr-server-1",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sport-1-fr-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "BEIN SPORT 2 FR",
+    "c": "رياضة فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sport-2-fr-server-1",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sport-2-fr-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "BEIN SPORT 3 FR",
+    "c": "رياضة فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sport-3-fr-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "BEIN SPORT 4 MAX FR",
+    "c": "رياضة فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sport-4-fr-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "BEIN SPORT 5 MAX FR",
+    "c": "رياضة فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sport-5-fr-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "CANAL+ SPORT",
+    "c": "رياضة فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=canal-sport-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "CANAL+ SPORT 360",
+    "c": "رياضة فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=canal-sport-360-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "RMC SPORT 1 FR",
+    "c": "رياضة فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=rmc-sport-1-fr-server-0",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Bein Sports ENG Xtra (720p)",
+    "c": "رياضة فرنسية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-sports-eng-xtra-720p-hw76h5",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "AD NAT GEO HD",
+    "c": "وثائقية",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=ad-nat-geo-hd-server-0-htfe7j",
+        "t": "v"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/live/shahid_shaka.php?id=national_geo",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Al Jazeera Documentary",
+    "c": "وثائقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=al-jazeera-documentary-5tw2kf",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Asharq Documentary",
+    "c": "وثائقية",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=asharq-documentary-bo05pl",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Bein Movies 1 Premiere",
+    "c": "أفلام ومسلسلات",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-movies-1-premiere-720p-ojo18f",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Bein Movies 2 Action",
+    "c": "أفلام ومسلسلات",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-movies-2-action-1w2j10",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Bein Movies 3 Drama",
+    "c": "أفلام ومسلسلات",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-movies-3-drama-6g1xko",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Bein Movies 4 Family",
+    "c": "أفلام ومسلسلات",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=bein-movies-4-family-ufgso1",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Aflam",
+    "c": "أفلام ومسلسلات",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=aflam-vzrj7t",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "Spacetoon",
+    "c": "أطفال",
+    "s": [
+      {
+        "n": "PITA sync 2",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=spacetoon_live",
+        "t": "i"
+      },
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=spacetoon-server-0-2",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "4Kids_TV Algeria",
+    "c": "أطفال",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=4kids-tv-n6euix",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "أطفال ومواهب",
+    "c": "أطفال",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=server-0-33f3c5",
+        "t": "v"
+      }
+    ]
+  },
+  {
+    "n": "براعم",
+    "c": "أطفال",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=baraem",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "جيم",
+    "c": "أطفال",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=jscc1",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "طيور الجنة",
+    "c": "أطفال",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/radiant.php?id=toyoraljanah",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "المجد",
+    "c": "أطفال",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://www.elahmad.ru/tv/mobiletv/glarb.php?id=majid_tv",
+        "t": "i"
+      }
+    ]
+  },
+  {
+    "n": "Amou Yazid TV",
+    "c": "أطفال",
+    "s": [
+      {
+        "n": "PITA sync 1",
+        "u": "https://pita-proxy.khaled26101992.workers.dev/?c=amou-yazid-tv-server-0",
         "t": "v"
       }
     ]
