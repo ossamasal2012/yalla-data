@@ -1,0 +1,58 @@
+name: Sync PITA channels into Yalla Data
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Validate the transfer without changing channels.json"
+        required: false
+        default: true
+        type: boolean
+  schedule:
+    - cron: "23 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-pita-channels
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout yalla-data
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check existing Alwan updater parser
+        run: python scripts/update_alwan.py --self-test
+
+      - name: Import and validate private PITA channels
+        env:
+          PITA_PRIVATE_READ_TOKEN: ${{ secrets.PITA_PRIVATE_READ_TOKEN }}
+        run: |
+          args=()
+          if [ "${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}" = "true" ]; then
+            args+=(--dry-run)
+          fi
+          python scripts/sync_pita_channels.py "${args[@]}"
+
+      - name: Commit updated channel data
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.dry_run != true }}
+        run: |
+          if git diff --quiet -- channels.json; then
+            echo "No channel changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+users.noreply.github.com"
+          git add channels.json
+          git commit -m "Sync PITA channels into Yalla Data"
+          git push
