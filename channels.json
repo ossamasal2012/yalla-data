@@ -67,36 +67,41 @@
     "s": [
       {
         "n": "سيرفر 1",
-        "u": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
+        "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
         "t": "v"
       },
       {
         "n": "سيرفر 2",
-        "u": "https://ayassport.776740.ir.cdn.ir/hls2/bein1.m3u8",
+        "u": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
         "t": "v"
       },
       {
         "n": "سيرفر 3",
-        "u": "https://balance.footballii.ir/hls2/bein1.m3u8",
+        "u": "https://ayassport.776740.ir.cdn.ir/hls2/bein1.m3u8",
         "t": "v"
       },
       {
         "n": "سيرفر 4",
-        "u": "https://adam-bein.vercel.app/api/channel?ch=beee1",
+        "u": "https://balance.footballii.ir/hls2/bein1.m3u8",
         "t": "v"
       },
       {
         "n": "سيرفر 5",
-        "u": "https://watch.chababhwara.com/live1/master.m3u8",
+        "u": "https://adam-bein.vercel.app/api/channel?ch=beee1",
         "t": "v"
       },
       {
         "n": "سيرفر 6",
-        "u": "https://hls.buzworld.site/live1/master.m3u8",
+        "u": "https://watch.chababhwara.com/live1/master.m3u8",
         "t": "v"
       },
       {
         "n": "سيرفر 7",
+        "u": "https://hls.buzworld.site/live1/master.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "سيرفر 8",
         "u": "https://11iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8",
         "t": "v"
       }
@@ -109,11 +114,16 @@
     "s": [
       {
         "n": "سيرفر 1",
-        "u": "https://adam-bein.vercel.app/api/channel?ch=beee2",
+        "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
         "t": "v"
       },
       {
         "n": "سيرفر 2",
+        "u": "https://adam-bein.vercel.app/api/channel?ch=beee2",
+        "t": "v"
+      },
+      {
+        "n": "سيرفر 3",
         "u": "https://11iptv.s3.us-east-1.amazonaws.com/bein2/720p/manifest.m3u8",
         "t": "v"
       }
@@ -125,23 +135,28 @@
     "c": "كرة قدم",
     "s": [
       {
+        "n": "سيرفر 1",
+        "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
+        "t": "v"
+      },
+      {
         "n": "سيرفر 2",
-        "u": "https://hls.buzworld.site/live3/master.m3u8",
+        "u": "https://adam-bein.vercel.app/api/channel?ch=beee3",
         "t": "v"
       },
       {
         "n": "سيرفر 3",
-        "u": "https://11iptv.s3.us-east-1.amazonaws.com/bein3/720p/manifest.m3u8",
+        "u": "https://hls.buzworld.site/live3/master.m3u8",
         "t": "v"
       },
       {
         "n": "سيرفر 4",
-        "u": "https://watch.chababhwara.com/live3/master.m3u8",
+        "u": "https://11iptv.s3.us-east-1.amazonaws.com/bein3/720p/manifest.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 1",
-        "u": "https://adam-bein.vercel.app/api/channel?ch=beee3",
+        "n": "سيرفر 5",
+        "u": "https://watch.chababhwara.com/live3/master.m3u8",
         "t": "v"
       }
     ]
@@ -153,11 +168,16 @@
     "s": [
       {
         "n": "سيرفر 1",
-        "u": "https://adam-bein.vercel.app/api/channel?ch=beee4",
+        "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8",
         "t": "v"
       },
       {
         "n": "سيرفر 2",
+        "u": "https://adam-bein.vercel.app/api/channel?ch=beee4",
+        "t": "v"
+      },
+      {
+        "n": "سيرفر 3",
         "u": "https://11iptv.s3.us-east-1.amazonaws.com/bein4/720p/manifest.m3u8",
         "t": "v"
       }
@@ -170,11 +190,16 @@
     "s": [
       {
         "n": "سيرفر 1",
-        "u": "https://adam-bein.vercel.app/api/channel?ch=beee5",
+        "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8",
         "t": "v"
       },
       {
         "n": "سيرفر 2",
+        "u": "https://adam-bein.vercel.app/api/channel?ch=beee5",
+        "t": "v"
+      },
+      {
+        "n": "سيرفر 3",
         "u": "https://11iptv.s3.us-east-1.amazonaws.com/bein5/720p/manifest.m3u8",
         "t": "v"
       }
@@ -187,11 +212,16 @@
     "s": [
       {
         "n": "سيرفر 1",
-        "u": "https://adam-bein.vercel.app/api/channel?ch=beee6",
+        "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8",
         "t": "v"
       },
       {
         "n": "سيرفر 2",
+        "u": "https://adam-bein.vercel.app/api/channel?ch=beee6",
+        "t": "v"
+      },
+      {
+        "n": "سيرفر 3",
         "u": "https://11iptv.s3.us-east-1.amazonaws.com/bein6/720p/manifest.m3u8",
         "t": "v"
       }
@@ -204,11 +234,16 @@
     "s": [
       {
         "n": "سيرفر 1",
-        "u": "https://adam-bein.vercel.app/api/channel?ch=beee7",
+        "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8",
         "t": "v"
       },
       {
         "n": "سيرفر 2",
+        "u": "https://adam-bein.vercel.app/api/channel?ch=beee7",
+        "t": "v"
+      },
+      {
+        "n": "سيرفر 3",
         "u": "https://11iptv.s3.us-east-1.amazonaws.com/bein7/720p/manifest.m3u8",
         "t": "v"
       }
@@ -220,8 +255,12 @@
     "c": "كرة قدم",
     "s": [
       {
-
         "n": "سيرفر 1",
+        "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "سيرفر 2",
         "u": "https://adam-bein.vercel.app/api/channel?ch=beee8",
         "t": "v"
       }
@@ -233,9 +272,14 @@
     "c": "كرة قدم",
     "s": [
       {
-  "n": "سيرفر 1",
-  "u": "https://adam-bein.vercel.app/api/channel?ch=beee9",
-  "t": "v"
+        "n": "سيرفر 1",
+        "u": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "سيرفر 2",
+        "u": "https://adam-bein.vercel.app/api/channel?ch=beee9",
+        "t": "v"
       }
     ]
   },
