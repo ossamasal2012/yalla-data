@@ -713,6 +713,23 @@
       }
     ]
   },
+    {
+    "n": "الجنوب",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMIvFvLr7Qme_eZ1nccduHjB-hWUQiu7HVBfSV3jIhbw&s",
+    "c": "اخبار",
+    "s": [
+      {
+        "n": "سيرفر 1",
+        "u": "https://live.alissahost.net/hls/aljanoubtv/index.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "سيرفر 2 ",
+        "u": "https://live.alissahost.net/hls/aljanoubtv/480/stream.m3u8",
+        "t": "v" 
+      }
+    ]
+  },
   {
     "n": "FIFA+ (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
