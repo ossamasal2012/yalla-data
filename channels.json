@@ -731,6 +731,18 @@
     ]
   },
   {
+       "n": "الفرات",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLBMdN2mK4sBYeEHhxCbJUXHwf95zwRXkh5tToDIGcAQ&s=10",
+    "c": "اخبار",
+    "s": [
+      {
+        "n": "سيرفر 1",
+        "u": "https://ind.univiso.tv/live/663_00000000000000000502521051BE1164.m3u8?univiso_stream=1&proto=h",
+        "t": "v"
+       }
+    ]
+},
+  {
     "n": "FIFA+ (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
     "c": "كرة قدم",
