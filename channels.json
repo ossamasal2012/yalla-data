@@ -3029,175 +3029,212 @@
       }
     ]
   },
+    {
+    "n": " الجزيرة الاخبارية (1080p)",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAqcsFCku8bPnFt9I513ry5dKIPT2fz8CSq_RwXNSqrg&s=10",
+    "c": "أخبار",
+    "s": [
+      {
+        "n": "سيرفر 1",
+        "u": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
+        "t": "v"
+      },
+      {
+        "n": "سيرفر 2",
+        "u": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/02.m3u8",
+        "t": "v"
+         },
+      {
+        "n": "سيرفر 3",
+        "u": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/04.m3u8",
+        "t": "v"
+         },
+      {
+        "n": "سيرفر 4",
+        "u": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/01.m3u8",
+        "t": "v"
+         },
+      {
+        "n": "سيرفر 5"
+        "u": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/03.m3u8",
+        "t": "v"
+           },
+      {
+        "n": "سيرفر 6",
+        "u": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/05.m3u8",
+        "t": "v"
+      }
+    ]
+  },
   {
-    "n": "Al Jazeera (1080p)",
+    "n": "الجزيرة (1080p)",
     "logo": "https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540",
     "c": "أخبار",
     "s": [
       {
-        "n": "سيرفر 1 (getaj)",
+        "n": "سيرفر 1 ",
         "u": "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 2 (getaj)",
+        "n": "سيرفر 2",
         "u": "https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 3 (getaj)",
+        "n": "سيرفر 3 ",
         "u": "https://live-hls-apps-aja-v3-fa.getaj.net/AJA/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 4 (thehlive)",
+        "n": "سيرفر 4",
         "u": "https://live-hls-web-aja-fa.thehlive.com/AJA/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 5 (antik)",
+        "n": "سيرفر 5",
         "u": "https://dash4.antik.sk/live/test_aljazeera/playlist.m3u8",
         "t": "v"
       }
     ]
   },
   {
-    "n": "Al Jazeera English (1080p)",
+    "n": " الجزيرة الانجليزية (1080p)",
     "logo": "https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540",
     "c": "أخبار",
     "s": [
       {
-        "n": "سيرفر 1 (getaj)",
+        "n": "سيرفر 1 ",
         "u": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 2 (getaj)",
+        "n": "سيرفر 2",
         "u": "https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 3 (thehlive)",
+        "n": "سيرفر 3",
         "u": "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 4 (cloudfront)",
+        "n": "سيرفر 4 ",
         "u": "https://d1cy85syyhvqz5.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/aljazeeraLive/AJE/index.m3u8",
         "t": "v"
       }
     ]
   },
   {
-    "n": "Al Jazeera Arabic (1080p)",
+    "n": " الجزيرة العربية (1080p)",
     "logo": "https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540",
     "c": "أخبار",
     "s": [
       {
-        "n": "سيرفر 1 (getaj)",
+        "n": "سيرفر 1",
         "u": "https://live-hls-v3-aja.getaj.net/AJA-V3/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 2 (getaj)",
+        "n": "سيرفر 2",
         "u": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
         "t": "v"
       }
     ]
   },
   {
-    "n": "Al Jazeera Documentary (1080p) [Geo-blocked]",
+    "n": "الجزيرة الوثائقية (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/5dNJlLo.png",
     "c": "وثائقي",
     "s": [
       {
-        "n": "سيرفر 1 (getaj)",
+        "n": "سيرفر 1",
         "u": "https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 2 (getaj)",
+        "n": "سيرفر 2 ",
         "u": "https://live-hls-apps-ajd-v3-fa.getaj.net/AJD/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 3 (thehlive)",
+        "n": "سيرفر 3",
         "u": "https://live-hls-web-ajd-fa.thehlive.com/AJD/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 4 (getaj)",
+        "n": "سيرفر 4",
         "u": "https://live-hls-web-ajd.getaj.net/AJD/index.m3u8",
         "t": "v"
       }
     ]
   },
   {
-    "n": "Al Jazeera Mubasher 24 (1080p)",
+    "n": "الجزيرة مباشر 24 (1080p)",
     "logo": "https://i.imgur.com/DfJI4t5.png",
     "c": "أخبار",
     "s": [
       {
-        "n": "سيرفر 1 (getaj)",
+        "n": "سيرفر 1 ",
         "u": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 2 (getaj)",
+        "n": "سيرفر 2",
         "u": "https://live-hls-web-ajm24-fa.getaj.net/AJM24/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 3 (thehlive)",
+        "n": "سيرفر 3",
         "u": "https://live-hls-web-ajm24-fa.thehlive.com/AJM24/index.m3u8",
         "t": "v"
       }
     ]
   },
   {
-    "n": "Al Jazeera Mubasher (1080p)",
+    "n": "الجزيرة مباشر (1080p)",
     "logo": "https://i.imgur.com/DfJI4t5.png",
     "c": "أخبار",
     "s": [
       {
-        "n": "سيرفر 1 (getaj)",
+        "n": "سيرفر 1",
         "u": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 2 (getaj)",
+        "n": "سيرفر 2",
         "u": "https://live-hls-apps-ajm-v3-fa.getaj.net/AJM/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 3 (thehlive)",
+        "n": "سيرفر 3",
         "u": "https://live-hls-web-ajm-fa.thehlive.com/AJM/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 4 (getaj)",
+        "n": "سيرفر 4",
         "u": "https://live-hls-web-ajm.getaj.net/AJM/index.m3u8",
         "t": "v"
       }
     ]
   },
   {
-    "n": "Al Jazeera Mubasher Broadcast 2 (1080p)",
+    "n": "اذاعة الجزيرة مباشر 2 (1080p)",
     "logo": "https://i.imgur.com/DfJI4t5.png",
     "c": "أخبار",
     "s": [
       {
-        "n": "سيرفر 1 (getaj)",
+        "n": "سيرفر 1",
         "u": "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 2 (getaj)",
+        "n": "سيرفر 2",
         "u": "https://live-hls-web-ajm2-fa.getaj.net/AJM2/index.m3u8",
         "t": "v"
       },
       {
-        "n": "سيرفر 3 (thehlive)",
+        "n": "سيرفر 3 ",
         "u": "https://live-hls-web-ajm2-fa.thehlive.com/AJM2/index.m3u8",
         "t": "v"
       }
@@ -3209,7 +3246,7 @@
     "c": "ديني",
     "s": [
       {
-        "n": "سيرفر 1 (zeuscdn724)",
+        "n": "سيرفر 1 ",
         "u": "https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8",
         "t": "v"
       }
@@ -3221,7 +3258,7 @@
     "c": "غير مصنف",
     "s": [
       {
-        "n": "سيرفر 1 (zaytonatube)",
+        "n": "سيرفر 1",
         "u": "https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8",
         "t": "v"
       }
